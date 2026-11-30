@@ -1,33 +1,37 @@
 import { press } from "@/content/press";
 
+/**
+ * Direction B: the title on the left (4 of 12 columns), the links on the right (8), no rules
+ * between rows; each link reads headline first, outlet and date underneath.
+ */
 export function PressSection() {
   if (press.length === 0) return null;
 
   return (
     <section
       id="press"
-      className="flex scroll-mt-6 flex-col gap-6 lg:scroll-mt-12 lg:gap-8"
+      className="grid scroll-mt-6 grid-cols-1 gap-6 lg:scroll-mt-12 lg:grid-cols-12 lg:gap-x-6"
     >
-      <h2 className="font-serif text-[40px] leading-tight font-normal lg:text-[56px]">
+      <h2 className="font-serif text-[40px] leading-tight font-normal lg:col-span-4 lg:text-[64px]">
         Press
       </h2>
 
-      <ul className="flex flex-col border-t border-line">
+      <ul className="flex flex-col gap-1 lg:col-span-8 lg:pt-4">
         {press.map((item) => (
-          <li key={item.url} className="border-b border-line">
+          <li key={item.url}>
             <a
               href={item.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col gap-1 py-4 hover:text-accent motion-safe:transition-colors lg:flex-row lg:items-baseline lg:justify-between lg:gap-8"
+              className="group flex flex-col gap-1 py-3 motion-safe:transition-colors"
             >
-              <span>
+              <span className="text-[17px] leading-snug group-hover:text-accent lg:text-[19px]">
                 <span lang={item.lang}>{item.title}</span>
                 {item.translation && (
                   <span className="text-muted"> ({item.translation})</span>
                 )}
               </span>
-              <span className="text-[13px] text-muted lg:max-w-[40%] lg:shrink-0 lg:text-right lg:text-[15px]">
+              <span className="text-[13px] text-muted lg:text-[15px]">
                 {item.outlet}
                 {item.date ? `, ${item.date}` : ""}{" "}
                 <span aria-hidden="true">↗</span>
