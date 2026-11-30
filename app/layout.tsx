@@ -70,7 +70,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <SiteNav />
-        <main id="main" className="pt-(--header-height) lg:pl-70">
+        <main id="main">
           {children}
         </main>
         <SiteFooter />

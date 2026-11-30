@@ -33,78 +33,62 @@ const SQUIGGLE_MASK: CSSProperties = {
 type NavLinkProps = {
   item: NavItem;
   isActive: boolean;
-  variant: "mobile" | "desktop";
 };
 
-function NavLink({ item, isActive, variant }: NavLinkProps) {
-  const color = isActive ? "text-accent" : "text-muted hover:text-foreground";
-  const size = variant === "mobile" ? "text-[15px]" : "gap-3 text-[17px]";
+/** Desktop: the squiggle sits under the active link; mobile: colour only, to keep the bar short. */
+function NavLink({ item, isActive }: NavLinkProps) {
+  const color = isActive ? "text-accent" : "text-foreground/80 hover:text-foreground";
 
   return (
     <a
       href={`#${item.id}`}
       aria-current={isActive ? "location" : undefined}
-      className={`inline-flex min-h-11 items-center motion-safe:transition-colors ${size} ${color}`}
+      className={`relative inline-flex min-h-11 items-center text-[15px] motion-safe:transition-colors lg:text-base ${color}`}
     >
-      {variant === "desktop" && (
-        <span
-          aria-hidden="true"
-          style={SQUIGGLE_MASK}
-          className={`h-3 w-8 shrink-0 motion-safe:transition-colors ${isActive ? "bg-accent" : "bg-transparent"}`}
-        />
-      )}
       {item.label}
+      <span
+        aria-hidden="true"
+        style={SQUIGGLE_MASK}
+        className={`absolute -bottom-0.5 left-1/2 hidden h-2 w-6 -translate-x-1/2 motion-safe:transition-colors lg:block ${isActive ? "bg-accent" : "bg-transparent"}`}
+      />
     </a>
   );
 }
 
+/**
+ * One fixed top bar for every screen size (direction B, "Escena").
+ * Over the hero photo it is transparent, so the photo runs to the top edge;
+ * once the hero has scrolled past the reading line it gets the page background
+ * and a hairline, so the links stay legible over text.
+ * Mobile: signature above the links (no hamburger: four links fit in 320px).
+ * Desktop: signature left, links right, on one row.
+ */
 export function SiteNav() {
   const active = useActiveSection(TRACKED_IDS);
+  const overHero = active === null || active === HERO_ID;
+  const surface = overHero
+    ? "border-transparent bg-transparent"
+    : "border-line bg-background";
 
   return (
-    <>
-      {/* Mobile and tablet: fixed top bar, no hamburger. */}
-      <header className="fixed inset-x-0 top-0 z-40 flex h-(--header-height) flex-col justify-center gap-1 border-b border-line bg-background px-5 lg:hidden">
-        {/* w-36: 144×38px, so the name and the 44px links fit in the 96px bar. */}
-        <a href={`#${HERO_ID}`} className="self-start">
-          <Signature label={site.name} className="w-36" />
+    <header
+      className={`fixed inset-x-0 top-0 z-40 border-b motion-safe:transition-colors ${surface}`}
+    >
+      <div className="mx-auto flex h-(--header-height) max-w-[1280px] flex-col justify-center gap-1 px-5 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+        {/* Mobile w-36: 144×38px, so the name and the 44px links fit in the 96px bar. Desktop w-48: 192×51px. */}
+        <a href={`#${HERO_ID}`} className="self-start lg:self-center">
+          <Signature label={site.name} className="w-36 lg:w-48" />
         </a>
         <nav aria-label="Main">
-          {/* gap-5: the four links (15px, no uppercase) take ~240px, so they fit down to a 320px screen. */}
-          <ul className="flex gap-5">
+          <ul className="flex gap-5 lg:gap-8">
             {navItems.map((item) => (
               <li key={item.id}>
-                <NavLink
-                  item={item}
-                  isActive={active === item.id}
-                  variant="mobile"
-                />
+                <NavLink item={item} isActive={active === item.id} />
               </li>
             ))}
           </ul>
         </nav>
-      </header>
-
-      {/* Desktop: fixed side menu. */}
-      <header className="fixed inset-y-0 left-0 z-40 hidden w-70 flex-col gap-12 overflow-y-auto px-10 py-12 lg:flex">
-        {/* w-50: the full 200px left inside the 280px menu by its 40px side padding (200×53px). */}
-        <a href={`#${HERO_ID}`} className="self-start">
-          <Signature label={site.name} className="w-50" />
-        </a>
-        <nav aria-label="Main">
-          <ul className="flex flex-col gap-2">
-            {navItems.map((item) => (
-              <li key={item.id}>
-                <NavLink
-                  item={item}
-                  isActive={active === item.id}
-                  variant="desktop"
-                />
-              </li>
-            ))}
-          </ul>
-        </nav>
-      </header>
-    </>
+      </div>
+    </header>
   );
 }

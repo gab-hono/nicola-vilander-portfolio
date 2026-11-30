@@ -18,7 +18,7 @@ const TYPE_CREDIT = {
 
 export function SiteFooter() {
   return (
-    <footer className="px-5 lg:pr-16 lg:pl-70">
+    <footer className="mx-auto max-w-[1280px] px-5 lg:px-10">
       <div className="flex flex-col gap-2 border-t border-line py-10 text-[13px] text-muted lg:flex-row lg:justify-between lg:gap-4 lg:py-12">
         <p>
           © {COPYRIGHT_YEAR} {site.name}

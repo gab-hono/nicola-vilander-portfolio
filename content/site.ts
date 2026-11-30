@@ -17,9 +17,9 @@ export const site: Site = {
   heroImage: {
     src: heroImage,
     alt: "Black-and-white portrait of Nícola Vilander-Gajardo seated in front of a grand piano, head tilted and resting on her hands",
-    // Portrait photo with the face in its lower half: keeps the face in frame when the
-    // tablet (4:3) and desktop heroes crop it to a wider format.
-    position: "55% 75%",
+    // Full-screen hero (direction B): the face is in the lower part of the photo and the name
+    // sits over the dark curtain above it, so the crop favours the bottom of the photo.
+    position: "55% 88%",
   },
   email: "nicola.vilander@gmail.com",
   linkedinUrl: "https://www.linkedin.com/in/nicolavilander",

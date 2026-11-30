@@ -14,13 +14,13 @@
 
 @layer base {
   :root {
-    /* Height of the fixed mobile/tablet top bar. 0 on desktop (side menu). */
+    /* Height of the fixed top bar: two rows on mobile (signature over links), one row on desktop. */
     --header-height: 6rem;
   }
 
   @media (width >= 64rem) {
     :root {
-      --header-height: 0px;
+      --header-height: 5rem;
     }
   }
 
