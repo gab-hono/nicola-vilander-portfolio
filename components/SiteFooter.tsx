@@ -9,13 +9,6 @@ const SITE_CREDIT = {
   url: "https://www.gabrielhono.com",
 };
 
-/** Required by the CUTE licence: credit the typeface's designers and link to its original publication. */
-const TYPE_CREDIT = {
-  label: "Enby Gertrude",
-  designers: "Valentin Chauveau & Léna Salabert-Triby",
-  url: "https://typotheque.genderfluid.space",
-};
-
 export function SiteFooter() {
   return (
     <footer className="mx-auto max-w-[1280px] px-5 lg:px-10">
@@ -34,19 +27,6 @@ export function SiteFooter() {
             {SITE_CREDIT.label}
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
-        </p>
-        <p>
-          Set in{" "}
-          <a
-            href={TYPE_CREDIT.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline decoration-1 underline-offset-4 hover:text-foreground motion-safe:transition-colors"
-          >
-            {TYPE_CREDIT.label}
-            <span className="sr-only"> (opens in a new tab)</span>
-          </a>{" "}
-          by {TYPE_CREDIT.designers}
         </p>
       </div>
     </footer>

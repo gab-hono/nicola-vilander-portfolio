@@ -19,7 +19,8 @@ const GIVEN_NAMES = nameParts.join(" ");
  * large. The roles, smaller, stay in the darker part, under the name.
  *
  * Mobile: the name scales with the screen (clamp) so "Vilander-Gajardo" fits on one line
- * down to a 320px screen (Enby Gertrude: 8.06em wide, 34px × 8.06 = 274px < 280px).
+ * down to a 320px screen (Rosarivo: 8.19em wide, 34px × 8.19 = 278px < 280px; 10.5vw keeps it under
+ * the column from 320px up).
  */
 export function HeroSection() {
   const image = site.heroImage;
@@ -48,7 +49,7 @@ export function HeroSection() {
       />
 
       <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-4 px-5 pt-[calc(var(--header-height)+1.5rem)] lg:gap-6 lg:px-10 lg:pt-[calc(var(--header-height)+3rem)]">
-        <h1 className="max-w-4xl font-serif text-[clamp(2.125rem,10.7vw,2.75rem)] leading-[1.02] font-normal text-balance lg:text-[88px] lg:leading-[0.98] min-[1440px]:text-[104px]">
+        <h1 className="max-w-4xl font-serif text-[clamp(2.125rem,10.5vw,2.75rem)] leading-[1.02] font-normal text-balance lg:text-[88px] lg:leading-[0.98] min-[1440px]:text-[104px]">
           {GIVEN_NAMES} <span className="whitespace-nowrap">{SURNAME}</span>
         </h1>
         <p className="text-[15px] lg:text-[17px]">

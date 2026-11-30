@@ -9,7 +9,7 @@
   --color-surface: #151515;
 
   --font-sans: var(--font-schibsted-grotesk), system-ui, sans-serif;
-  --font-serif: var(--font-enby-gertrude), Georgia, serif;
+  --font-serif: var(--font-rosarivo), Georgia, serif;
 }
 
 @layer base {

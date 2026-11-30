@@ -11,7 +11,7 @@ One-page portfolio for **Nícola Vilander-Gajardo**, a Chilean transdisciplinary
 - [Next.js 16](https://nextjs.org) (App Router), statically rendered
 - React 19 and TypeScript
 - [Tailwind CSS v4](https://tailwindcss.com) (CSS-first configuration, design tokens in `app/globals.css`)
-- `next/font`: Schibsted Grotesk (Google Fonts, self-hosted at build time) and Enby Gertrude (local file in `app/fonts/enby-gertrude/`, CUTE licence)
+- `next/font`: Schibsted Grotesk (Google Fonts, self-hosted at build time) and Rosarivo (Google Fonts)
 - Deployed on [Vercel](https://vercel.com); every push to `main` triggers a production deploy
 
 ## Highlights
@@ -71,5 +71,4 @@ npm run images   # process original photos (see below)
 ## Credits
 
 - Design and development: [Gabriel Hono](https://www.gabrielhono.com)
-- Typeface: [Enby Gertrude](https://typotheque.genderfluid.space) by Valentin Chauveau and Léna Salabert-Triby, Bye Bye Binary type library (CUTE licence, see `app/fonts/enby-gertrude/`)
 - All texts, photographs and artworks © Nícola Vilander-Gajardo and the credited photographers. They are not covered by any licence for reuse.

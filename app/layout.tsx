@@ -1,21 +1,20 @@
 import type { Metadata } from "next";
-import { Schibsted_Grotesk } from "next/font/google";
-import localFont from "next/font/local";
+import { Rosarivo, Schibsted_Grotesk } from "next/font/google";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteNav } from "@/components/SiteNav";
 import { site } from "@/content/site";
 import "./globals.css";
 
 /**
- * Enby Gertrude (Valentin Chauveau and Léna Salabert-Triby, CUTE licence): headings, work titles
- * and the name in text form. A single style, used unmodified and not subset so the post-binary
- * ligatures are kept (see app/fonts/enby-gertrude/README.md).
+ * Rosarivo (Google Fonts, OFL): headings, work titles and the name in text form.
+ * Chosen on 30 Nov to replace Enby Gertrude (Bye Bye Binary) with the closest open font
+ * that needs no credit line. Regular only: do not add bold utilities to font-serif text.
  */
-const enbyGertrude = localFont({
-  src: "./fonts/enby-gertrude/Enby_Gertrude_roman.woff2",
+const rosarivo = Rosarivo({
+  subsets: ["latin"],
   weight: "400",
-  style: "normal",
-  variable: "--font-enby-gertrude",
+  style: ["normal", "italic"],
+  variable: "--font-rosarivo",
   display: "swap",
 });
 
@@ -62,7 +61,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${enbyGertrude.variable} ${schibstedGrotesk.variable}`}>
+    <html lang="en" className={`${rosarivo.variable} ${schibstedGrotesk.variable}`}>
       <body>
         <a
           href="#main"
