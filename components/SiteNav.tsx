@@ -1,6 +1,5 @@
 "use client";
 
-import type { CSSProperties } from "react";
 import { HERO_ID, navItems, type NavItem } from "@/content/navigation";
 import { site } from "@/content/site";
 import type { SectionId } from "@/content/types";
@@ -13,29 +12,12 @@ const TRACKED_IDS: readonly (SectionId | typeof HERO_ID)[] = [
   ...navItems.map((item) => item.id),
 ];
 
-/**
- * The brush squiggle is used as a mask, so its color comes from the
- * background utility (bg-accent) and follows the accent token.
- * It is a 128×51 alpha PNG (~3 KB): the original was a traced bitmap
- * (1 440 SVG paths, ~188 KB) for a 32×12 px icon.
- */
-const SQUIGGLE_MASK: CSSProperties = {
-  maskImage: "url(/squiggle.png)",
-  maskSize: "contain",
-  maskRepeat: "no-repeat",
-  maskPosition: "center",
-  WebkitMaskImage: "url(/squiggle.png)",
-  WebkitMaskSize: "contain",
-  WebkitMaskRepeat: "no-repeat",
-  WebkitMaskPosition: "center",
-};
-
 type NavLinkProps = {
   item: NavItem;
   isActive: boolean;
 };
 
-/** Desktop: the squiggle sits under the active link; mobile: colour only, to keep the bar short. */
+/** The active link is marked by colour only. */
 function NavLink({ item, isActive }: NavLinkProps) {
   const color = isActive ? "text-accent" : "text-foreground/80 hover:text-foreground";
 
@@ -43,14 +25,9 @@ function NavLink({ item, isActive }: NavLinkProps) {
     <a
       href={`#${item.id}`}
       aria-current={isActive ? "location" : undefined}
-      className={`relative inline-flex min-h-11 items-center text-[15px] motion-safe:transition-colors lg:text-base ${color}`}
+      className={`inline-flex min-h-11 items-center text-[15px] motion-safe:transition-colors lg:text-base ${color}`}
     >
       {item.label}
-      <span
-        aria-hidden="true"
-        style={SQUIGGLE_MASK}
-        className={`absolute -bottom-0.5 left-1/2 hidden h-2 w-6 -translate-x-1/2 motion-safe:transition-colors lg:block ${isActive ? "bg-accent" : "bg-transparent"}`}
-      />
     </a>
   );
 }

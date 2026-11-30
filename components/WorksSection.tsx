@@ -7,20 +7,21 @@ export function WorksSection() {
       id="works"
       className="flex scroll-mt-6 flex-col gap-16 lg:scroll-mt-12 lg:gap-24"
     >
-      <div className="flex flex-col gap-6 lg:gap-8">
-        <h2 className="font-serif text-[40px] leading-tight font-normal lg:text-[56px]">
+      <div className="flex flex-col gap-6 lg:gap-10">
+        <h2 className="font-serif text-[40px] leading-tight font-normal lg:text-[64px]">
           Works
         </h2>
 
+        {/* Index: two columns on desktop (8 works = 4 rows per column), no rules between rows. */}
         <nav aria-label="Works index">
-          <ol className="border-t border-line">
+          <ol className="grid grid-cols-1 lg:grid-flow-col lg:grid-cols-2 lg:grid-rows-4 lg:gap-x-12">
             {projects.map((project) => (
-              <li key={project.slug} className="border-b border-line">
+              <li key={project.slug}>
                 <a
                   href={`#${project.slug}`}
-                  className="flex min-h-11 items-baseline justify-between gap-4 py-3 hover:text-accent motion-safe:transition-colors lg:gap-6 lg:py-3.5"
+                  className="flex min-h-11 items-baseline gap-4 py-2 hover:text-accent motion-safe:transition-colors"
                 >
-                  <span className="font-serif text-lg lg:text-2xl">
+                  <span className="flex-1 font-serif text-lg lg:text-2xl">
                     {project.title}
                   </span>
                   <span className="shrink-0 text-[13px] whitespace-nowrap text-muted lg:text-[15px]">
@@ -33,9 +34,9 @@ export function WorksSection() {
         </nav>
       </div>
 
-      <div className="flex flex-col gap-16 lg:gap-24">
-        {projects.map((project) => (
-          <ProjectArticle key={project.slug} project={project} />
+      <div className="flex flex-col gap-24 lg:gap-36">
+        {projects.map((project, index) => (
+          <ProjectArticle key={project.slug} project={project} reverse={index % 2 === 1} />
         ))}
       </div>
     </section>

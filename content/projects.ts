@@ -42,6 +42,8 @@ export const projects: Project[] = [
     videos: [],
     // No photo credit while the only image is her own handwriting.
     credits: null,
+    // black-and-white handwritten title
+    accent: null,
   },
   {
     slug: "listening-southward",
@@ -56,6 +58,8 @@ export const projects: Project[] = [
     // Published without images (30 Nov): the photo by Adriana García Picasso never arrived.
     // Credit to restore with it: "Photos: Adriana García Picasso".
     credits: null,
+    // no photo yet
+    accent: null,
   },
   {
     slug: "mister-the-earrings",
@@ -90,6 +94,8 @@ export const projects: Project[] = [
     ],
     videos: [],
     credits: "Photos: Guildhall School",
+    // black-and-white photos
+    accent: null,
   },
   {
     slug: "action-is-overtaken",
@@ -115,6 +121,8 @@ export const projects: Project[] = [
     // TODO: sound composition video pending.
     videos: [{ title: "Action is Overtaken (teaser)", provider: "youtube", id: "TTmC9uwqMZk" }],
     credits: "Still frames from ‘Action is Overtaken’, dir. Nícola Vilander-Gajardo (2021)",
+    // forest green of the lead still (#4b5f28)
+    accent: "#81a63f",
   },
   {
     slug: "pam-berry",
@@ -141,6 +149,8 @@ export const projects: Project[] = [
     // Nícola (27 Nov): Pam Berry photographer is Cristián Villanueva. Assumed: the CV_PBe files are his
     // and pam_berry-25/45 come from the 2022 Muestra (to confirm with her).
     credits: "Photos: Muestra Nacional de Dramaturgia (2022), Cristián Villanueva (@agradablesujeto, 2024)",
+    // red of the stage light (#800512)
+    accent: "#f96c7b",
   },
   {
     slug: "pedagogy-of-the-affect",
@@ -173,6 +183,8 @@ export const projects: Project[] = [
     ],
     videos: [],
     credits: "Photos: Vicente Fernández & The Grange School",
+    // warm ochre of the sunlit courtyard (#7d5a40)
+    accent: "#c59067",
   },
   {
     slug: "divas",
@@ -197,6 +209,8 @@ export const projects: Project[] = [
     ],
     videos: [],
     credits: "Photos: Eduardo Vial Paúl (2019)",
+    // black-and-white photos
+    accent: null,
   },
   {
     slug: "elektra",
@@ -221,5 +235,7 @@ export const projects: Project[] = [
     ],
     videos: [],
     credits: "Photos: Juan Ramírez Jardua",
+    // near black-and-white photos
+    accent: null,
   },
 ];

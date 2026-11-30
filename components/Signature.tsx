@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 
 /**
  * Nícola's handwritten name (public/signature.svg, viewBox 1559×414) drawn as a CSS mask,
- * like the menu squiggle: the file is downloaded once and cached, and the colour comes
+ * so the file is downloaded once and cached, and the colour comes
  * from bg-current, so it follows the text colour of wherever it is placed.
  */
 const SIGNATURE_MASK: CSSProperties = {

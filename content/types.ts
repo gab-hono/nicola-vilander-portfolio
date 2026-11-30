@@ -46,6 +46,12 @@ export type Project = {
   videos: Video[];
   /** Project-level credit line, e.g. "Photos: Eduardo Vial Paúl (2019)". */
   credits: string | null;
+  /**
+   * The work's own colour (title and rule above its text), taken from its lead photo and
+   * lightened to 7:1 against the background so it also works for small text.
+   * null for black-and-white work or without a photo: the title stays in the foreground colour.
+   */
+  accent: string | null;
 };
 
 export type PressItem = {
