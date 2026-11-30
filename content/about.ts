@@ -6,7 +6,7 @@ import researchImage from "./images/mister-the-earrings/1g4a7175.jpg";
 // Texts validated by Nícola (7 Nov); name updated to "Vilander-Gajardo" (11 Nov).
 // Images added on 13 Nov. Press moved to press.ts (17 Nov).
 // 18 Nov: work titles in _italics_; Research enumerations moved to lists (same wording, newest first).
-// Pending: practice photo credit.
+// Practice photo credit (27 Nov): Nícola named Cristián Villanueva as the Pam Berry photographer; the CV_PBe files are assumed to be his (to confirm).
 export const about: About = {
   bio: "Nícola Vilander-Gajardo is a Chilean transdisciplinary artist, performer, and educator working across opera, theatre, and artistic research. Her practice approaches opera and performance as entangled bio-socio-cultural phenomena. Grounded in trans experience, social justice frameworks, and inclusive pedagogies, her work engages human and more-than-human bodies as collaborators. By deliberately blurring the boundaries between artist, performer, and audience, her practice foregrounds collective authorship, affective circulation, and embodied modes of knowing that challenge canonical, colonial, and binary structures within opera and performance.",
 
@@ -38,9 +38,8 @@ export const about: About = {
     image: {
       src: practiceImage,
       alt: "A performer in a dark coat sits on a red ball, one hand raised, in front of a giant red circle on stage",
-      // TODO: credit pending — Pam Berry photographer by session.
     },
-    credits: null,
+    credits: "Photo: Cristián Villanueva (@agradablesujeto)",
   },
 
   research: {

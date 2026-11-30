@@ -50,12 +50,15 @@ export function ProjectArticle({ project }: { project: Project }) {
         </p>
       </header>
 
-      <MediaImage
-        image={leadImage}
-        placeholderLabel={`lead image, ${title}`}
-        className="aspect-4/3 lg:aspect-video"
-        sizes={FULL_COLUMN_SIZES}
-      />
+      {/* A work without a lead image (e.g. Listening Southward) shows text only, no placeholder. */}
+      {leadImage && (
+        <MediaImage
+          image={leadImage}
+          placeholderLabel={`lead image, ${title}`}
+          className="aspect-4/3 lg:aspect-video"
+          sizes={FULL_COLUMN_SIZES}
+        />
+      )}
 
       {hasMedia ? (
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-start lg:gap-16">

@@ -65,9 +65,9 @@ export function SiteNav() {
     <>
       {/* Mobile and tablet: fixed top bar, no hamburger. */}
       <header className="fixed inset-x-0 top-0 z-40 flex h-(--header-height) flex-col justify-center gap-1 border-b border-line bg-background px-5 lg:hidden">
-        {/* w-28: 112×43px, so the name and the 44px links fit in the 96px bar. */}
+        {/* w-36: 144×38px, so the name and the 44px links fit in the 96px bar. */}
         <a href={`#${HERO_ID}`} className="self-start">
-          <Signature label={site.name} className="w-28" />
+          <Signature label={site.name} className="w-36" />
         </a>
         <nav aria-label="Main">
           {/* gap-5: the four links (15px, no uppercase) take ~240px, so they fit down to a 320px screen. */}
@@ -87,7 +87,7 @@ export function SiteNav() {
 
       {/* Desktop: fixed side menu. */}
       <header className="fixed inset-y-0 left-0 z-40 hidden w-70 flex-col gap-12 overflow-y-auto px-10 py-12 lg:flex">
-        {/* w-50: the full 200px left inside the 280px menu by its 40px side padding. */}
+        {/* w-50: the full 200px left inside the 280px menu by its 40px side padding (200×53px). */}
         <a href={`#${HERO_ID}`} className="self-start">
           <Signature label={site.name} className="w-50" />
         </a>

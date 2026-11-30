@@ -1,12 +1,12 @@
 import type { CSSProperties } from "react";
 
 /**
- * Nícola's handwritten name (public/signature.svg, viewBox 567×220) drawn as a CSS mask,
+ * Nícola's handwritten name (public/signature.svg, viewBox 1559×414) drawn as a CSS mask,
  * like the menu squiggle: the file is downloaded once and cached, and the colour comes
  * from bg-current, so it follows the text colour of wherever it is placed.
  */
 const SIGNATURE_MASK: CSSProperties = {
-  aspectRatio: "567 / 220",
+  aspectRatio: "1559 / 414",
   maskImage: "url(/signature.svg)",
   maskSize: "contain",
   maskRepeat: "no-repeat",

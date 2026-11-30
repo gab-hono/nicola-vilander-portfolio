@@ -1,4 +1,5 @@
 import type { Project } from "./types";
+import moreThanHumanTitle from "./images/a-more-than-human-opera/handwritten-title.jpg";
 import actionLead from "./images/action-is-overtaken/escena-11-a-17-14.jpg";
 import actionLake from "./images/action-is-overtaken/escena-11-a-17-9.jpg";
 import actionHouse from "./images/action-is-overtaken/escena-2-a-10-2.jpg";
@@ -19,7 +20,8 @@ import pamBerryBall from "./images/pam-berry/cv-pbe-107.jpg";
 // Images added on 13 Nov (Action is Overtaken, Pam Berry, Mister, Divas) and 23 Nov (Elektra).
 // Mister description by Nícola (17 Nov).
 // 18 Nov: work titles in _italics_; enumerations moved to lists (same wording, newest first).
-// Pending from Nícola: Pam Berry photo credits, remaining images and video IDs.
+// 27 Nov: Pam Berry credits, Pedagogy years and the Action is Overtaken teaser from Nícola.
+// Pending from Nícola: remaining images and the sound composition video.
 export const projects: Project[] = [
   {
     slug: "a-more-than-human-opera",
@@ -28,10 +30,16 @@ export const projects: Project[] = [
     role: "Director, Performer, Playwright",
     description:
       "_A More-than-Human Opera_ is an immersive, practice-as-research project that reconceives opera as a more-than-human assemblage in which voice, audience, technology, and environment are co-constitutive agents. Through AI-mediated vocal processing, immersive staging, and participatory dramaturgies, the work interrogates how binary operatic norms are materially produced and how they might be destabilised through trans* vocal embodiment and technological non-recognition.",
-    leadImage: null,
+    // Nícola's handwritten title (uploaded 13 Nov, chosen as lead image on 30 Nov: no photos of this work yet).
+    // Lighting evened out and the paper extended to 4:3, so neither crop (4:3 mobile, 16:9 desktop) cuts the letters.
+    leadImage: {
+      src: moreThanHumanTitle,
+      alt: "The title “A More-than-Human Opera” handwritten in black marker capitals on white paper",
+    },
     gallery: [],
     videos: [],
-    credits: "Photos: Nícola Vilander-Gajardo",
+    // No photo credit while the only image is her own handwriting.
+    credits: null,
   },
   {
     slug: "listening-southward",
@@ -43,7 +51,9 @@ export const projects: Project[] = [
     leadImage: null,
     gallery: [],
     videos: [],
-    credits: "Photos: Adriana García Picasso",
+    // Published without images (30 Nov): the photo by Adriana García Picasso never arrived.
+    // Credit to restore with it: "Photos: Adriana García Picasso".
+    credits: null,
   },
   {
     slug: "mister-the-earrings",
@@ -100,8 +110,8 @@ export const projects: Project[] = [
         alt: "A figure at the foot of a wooden staircase, backlit by a tall window",
       },
     ],
-    // TODO: teaser and sound composition video IDs pending.
-    videos: [],
+    // TODO: sound composition video pending.
+    videos: [{ title: "Action is Overtaken (teaser)", provider: "youtube", id: "TTmC9uwqMZk" }],
     credits: "Still frames from ‘Action is Overtaken’, dir. Nícola Vilander-Gajardo (2021)",
   },
   {
@@ -126,8 +136,9 @@ export const projects: Project[] = [
       },
     ],
     videos: [],
-    // Kept from the PDF until Nícola confirms them.
-    credits: "Photos: Muestra Nacional de Dramaturgia (2022), @agradablesujeto (2024)",
+    // Nícola (27 Nov): Pam Berry photographer is Cristián Villanueva. Assumed: the CV_PBe files are his
+    // and pam_berry-25/45 come from the 2022 Muestra (to confirm with her).
+    credits: "Photos: Muestra Nacional de Dramaturgia (2022), Cristián Villanueva (@agradablesujeto, 2024)",
   },
   {
     slug: "pedagogy-of-the-affect",
@@ -139,12 +150,11 @@ export const projects: Project[] = [
     lists: [
       {
         label: "Student productions directed and mentored",
-        // TODO: years for Angels in America and The Just Assassins (the source text only dates the group as 2024).
         items: [
           "_A Midsummer Night’s Dream_ (2025)",
           "_The Bald Soprano_ (2024)",
-          "_The Just Assassins_",
-          "_Angels in America_",
+          "_The Just Assassins_ (2024)",
+          "_Angels in America_ (2024)",
           "_Tragic_ (2023)",
         ],
       },
