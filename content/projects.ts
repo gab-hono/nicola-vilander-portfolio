@@ -235,7 +235,7 @@ export const projects: Project[] = [
     ],
     videos: [],
     credits: "Photos: Juan Ramírez Jardua",
-    // near black-and-white photos
-    accent: null,
+    // cold blue of the stage light and the dress in the doorway photo (#394f5d)
+    accent: "#6ba2c7",
   },
 ];

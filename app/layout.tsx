@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Work_Sans } from "next/font/google";
+import { Schibsted_Grotesk } from "next/font/google";
 import localFont from "next/font/local";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteNav } from "@/components/SiteNav";
@@ -19,11 +19,12 @@ const enbyGertrude = localFont({
   display: "swap",
 });
 
-const workSans = Work_Sans({
+/** Schibsted Grotesk: navigation, body text and labels. Chosen over Work Sans (30 Nov) to move away from the generic look. */
+const schibstedGrotesk = Schibsted_Grotesk({
   subsets: ["latin"],
   // Real italics for the work titles set in _underscores_ inside body text (RichText).
   style: ["normal", "italic"],
-  variable: "--font-work-sans",
+  variable: "--font-schibsted-grotesk",
   display: "swap",
 });
 
@@ -61,7 +62,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${enbyGertrude.variable} ${workSans.variable}`}>
+    <html lang="en" className={`${enbyGertrude.variable} ${schibstedGrotesk.variable}`}>
       <body>
         <a
           href="#main"

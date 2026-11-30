@@ -11,7 +11,7 @@ One-page portfolio for **Nícola Vilander-Gajardo**, a Chilean transdisciplinary
 - [Next.js 16](https://nextjs.org) (App Router), statically rendered
 - React 19 and TypeScript
 - [Tailwind CSS v4](https://tailwindcss.com) (CSS-first configuration, design tokens in `app/globals.css`)
-- `next/font`: Work Sans (Google Fonts, self-hosted at build time) and Enby Gertrude (local file in `app/fonts/enby-gertrude/`, CUTE licence)
+- `next/font`: Schibsted Grotesk (Google Fonts, self-hosted at build time) and Enby Gertrude (local file in `app/fonts/enby-gertrude/`, CUTE licence)
 - Deployed on [Vercel](https://vercel.com); every push to `main` triggers a production deploy
 
 ## Highlights
