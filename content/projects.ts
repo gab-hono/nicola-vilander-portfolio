@@ -1,5 +1,7 @@
 import type { Project } from "./types";
 import moreThanHumanTitle from "./images/a-more-than-human-opera/handwritten-title.jpg";
+import pedagogyArch from "./images/pedagogy-of-the-affect/pedagogy-6.jpg";
+import pedagogySculpture from "./images/pedagogy-of-the-affect/pedagogy-3.jpg";
 import actionLead from "./images/action-is-overtaken/escena-11-a-17-14.jpg";
 import actionLake from "./images/action-is-overtaken/escena-11-a-17-9.jpg";
 import actionHouse from "./images/action-is-overtaken/escena-2-a-10-2.jpg";
@@ -17,7 +19,7 @@ import pamBerryDuo from "./images/pam-berry/cv-pbe-052.jpg";
 import pamBerryBall from "./images/pam-berry/cv-pbe-107.jpg";
 
 // Texts validated by Nícola (7 Nov); roles and credits updated with her answers (11 Nov).
-// Images added on 13 Nov (Action is Overtaken, Pam Berry, Mister, Divas) and 23 Nov (Elektra).
+// Images added on 13 Nov (Action is Overtaken, Pam Berry, Mister, Divas), 23 Nov (Elektra) and 30 Nov (Pedagogy of the Affect).
 // Mister description by Nícola (17 Nov).
 // 18 Nov: work titles in _italics_; enumerations moved to lists (same wording, newest first).
 // 27 Nov: Pam Berry credits, Pedagogy years and the Action is Overtaken teaser from Nícola.
@@ -159,8 +161,16 @@ export const projects: Project[] = [
         ],
       },
     ],
-    leadImage: null,
-    gallery: [],
+    leadImage: {
+      src: pedagogyArch,
+      alt: "Two performers in the arch of a school cloister: one stretches an arm up along the arch, the other lies back on the ledge with legs raised against the wall",
+    },
+    gallery: [
+      {
+        src: pedagogySculpture,
+        alt: "A young performer looks up through a bronze sculpture of standing figures, in a sunlit courtyard",
+      },
+    ],
     videos: [],
     credits: "Photos: Vicente Fernández & The Grange School",
   },
