@@ -32,7 +32,8 @@ const DESCRIPTION =
   "Chilean transdisciplinary artist, actress, director and researcher working across opera, theatre and artistic research.";
 
 /**
- * The Open Graph image is app/opengraph-image.jpg (1200×630, centre crop of the hero photo)
+ * The Open Graph image is app/opengraph-image.jpg (1200×630: the hero portrait, the hero's shade
+ * and the name and roles, made with Rosarivo and Schibsted Grotesk on 30 Nov)
  * with its alt text in opengraph-image.alt.txt; Next.js adds the og:image tags from those files.
  */
 export const metadata: Metadata = {
