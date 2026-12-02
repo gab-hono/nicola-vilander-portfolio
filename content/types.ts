@@ -42,6 +42,11 @@ export type Project = {
   lists?: TextList[];
   /** null until the photo arrives; the component renders a placeholder. */
   leadImage: ImageAsset | null;
+  /**
+   * "wide": the lead image spans the full width at its own proportions, text underneath.
+   * For panoramic images that a 3:2 frame would crop (A More-than-Human Opera). Default: image beside text.
+   */
+  leadLayout?: "wide";
   gallery: ImageAsset[];
   videos: Video[];
   /** Project-level credit line, e.g. "Photos: Eduardo Vial Paúl (2019)". */

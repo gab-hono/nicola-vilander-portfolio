@@ -1,5 +1,5 @@
 import type { Project } from "./types";
-import moreThanHumanTitle from "./images/a-more-than-human-opera/handwritten-title.jpg";
+import moreThanHumanSequence from "./images/a-more-than-human-opera/sequence.jpg";
 import pedagogyArch from "./images/pedagogy-of-the-affect/pedagogy-6.jpg";
 import pedagogySculpture from "./images/pedagogy-of-the-affect/pedagogy-3.jpg";
 import actionLead from "./images/action-is-overtaken/escena-11-a-17-14.jpg";
@@ -23,7 +23,8 @@ import pamBerryBall from "./images/pam-berry/cv-pbe-107.jpg";
 // Mister description by Nícola (17 Nov).
 // 18 Nov: work titles in _italics_; enumerations moved to lists (same wording, newest first).
 // 27 Nov: Pam Berry credits, Pedagogy years and the Action is Overtaken teaser from Nícola.
-// Pending from Nícola: remaining images and the sound composition video.
+// 2 Dec: A More-than-Human Opera lead image replaced by the sequence Nícola chose (wide layout);
+// Action is Overtaken videos moved to her Vimeo account, Prelude added. Listening Southward stays without image.
 export const projects: Project[] = [
   {
     slug: "a-more-than-human-opera",
@@ -32,12 +33,13 @@ export const projects: Project[] = [
     role: "Director, Performer, Playwright",
     description:
       "_A More-than-Human Opera_ is an immersive, practice-as-research project that reconceives opera as a more-than-human assemblage in which voice, audience, technology, and environment are co-constitutive agents. Through AI-mediated vocal processing, immersive staging, and participatory dramaturgies, the work interrogates how binary operatic norms are materially produced and how they might be destabilised through trans* vocal embodiment and technological non-recognition.",
-    // Nícola's handwritten title (uploaded 13 Nov, chosen as lead image on 30 Nov: no photos of this work yet).
-    // Lighting evened out and the paper extended to 4:3, so neither crop (4:3 mobile, 16:9 desktop) cuts the letters.
+    // Sequence chosen by Nícola (2 Dec): her handwritten title above three rehearsal stills.
+    // Panoramic (about 3.6:1), so it uses the wide layout instead of the 3:2 frame that would crop it.
     leadImage: {
-      src: moreThanHumanTitle,
-      alt: "The title “A More-than-Human Opera” handwritten in black marker capitals on white paper",
+      src: moreThanHumanSequence,
+      alt: "The title “A More-than-Human Opera” handwritten in white on black, above three black-and-white stills of a performer moving around a piano bench in a mirrored rehearsal studio",
     },
+    leadLayout: "wide",
     gallery: [],
     videos: [],
     // No photo credit while the only image is her own handwriting.
@@ -118,8 +120,15 @@ export const projects: Project[] = [
         alt: "A figure at the foot of a wooden staircase, backlit by a tall window",
       },
     ],
-    // TODO: sound composition video pending.
-    videos: [{ title: "Action is Overtaken (teaser)", provider: "youtube", id: "TTmC9uwqMZk" }],
+    // Both from Nícola's Vimeo account (2 Dec), which she keeps up to date.
+    videos: [
+      { title: "Action is Overtaken – Teaser (2024)", provider: "vimeo", id: "1044711204" },
+      {
+        title: "Action is Overtaken – Prelude, work sample (2021). Music: Wagner, Tristan und Isolde, Act I",
+        provider: "vimeo",
+        id: "1251780576",
+      },
+    ],
     credits: "Still frames from ‘Action is Overtaken’, dir. Nícola Vilander-Gajardo (2021)",
     // forest green of the lead still (#4b5f28)
     accent: "#81a63f",

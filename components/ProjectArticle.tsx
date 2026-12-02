@@ -8,6 +8,9 @@ import { VideoEmbed } from "./VideoEmbed";
 /** Lead image: 8 of 12 columns in the 1280px column on desktop, full width on mobile. */
 const LEAD_SIZES = "(min-width: 1024px) min(66vw, 800px), calc(100vw - 40px)";
 
+/** Wide lead image: the full 1280px column on desktop, full width on mobile. */
+const WIDE_LEAD_SIZES = "(min-width: 1024px) min(100vw, 1280px), calc(100vw - 40px)";
+
 /** Gallery: 3 columns across the 1280px column on desktop, 2 on mobile. */
 const GALLERY_SIZES = "(min-width: 1024px) min(31vw, 384px), calc((100vw - 52px) / 2)";
 
@@ -22,10 +25,13 @@ type ProjectArticleProps = {
  * alternating from one work to the next; gallery and videos run underneath across the
  * full width. The work's accent colour (from its photo) marks its title and the rule
  * above the text; black-and-white work keeps the foreground colour.
+ * A "wide" work (panoramic lead image) shows the image across the full width at its own
+ * proportions, with the text underneath.
  */
 export function ProjectArticle({ project, reverse = false }: ProjectArticleProps) {
-  const { slug, title, years, role, description, lists, leadImage, gallery, videos, credits, accent } =
+  const { slug, title, years, role, description, lists, leadImage, leadLayout, gallery, videos, credits, accent } =
     project;
+  const wide = leadLayout === "wide";
 
   const titleId = `${slug}-title`;
   const accentStyle = accent ? ({ "--work-accent": accent } as CSSProperties) : undefined;
@@ -33,8 +39,13 @@ export function ProjectArticle({ project, reverse = false }: ProjectArticleProps
   const ruleColor = accent ? "border-(--work-accent)" : "border-foreground";
 
   // Desktop placement: image and text share the first row, swapped on reverse.
-  const imagePlacement = reverse ? "lg:col-span-8 lg:col-start-5 lg:row-start-1" : "lg:col-span-8 lg:col-start-1 lg:row-start-1";
-  const textPlacement = !leadImage
+  // Wide: image on its own full row, text below it on the left.
+  const imagePlacement = wide
+    ? "lg:col-span-12"
+    : reverse
+      ? "lg:col-span-8 lg:col-start-5 lg:row-start-1"
+      : "lg:col-span-8 lg:col-start-1 lg:row-start-1";
+  const textPlacement = !leadImage || wide
     ? "lg:col-span-8"
     : reverse
       ? "lg:col-span-4 lg:col-start-1 lg:row-start-1"
@@ -52,13 +63,16 @@ export function ProjectArticle({ project, reverse = false }: ProjectArticleProps
         <MediaImage
           image={leadImage}
           placeholderLabel={`lead image, ${title}`}
-          className="aspect-4/3 lg:aspect-3/2"
+          className={wide ? "" : "aspect-4/3 lg:aspect-3/2"}
           figureClassName={imagePlacement}
-          sizes={LEAD_SIZES}
+          sizes={wide ? WIDE_LEAD_SIZES : LEAD_SIZES}
+          naturalRatio={wide}
         />
       )}
 
-      <div className={`flex flex-col gap-5 border-t-[6px] pt-5 lg:self-end ${ruleColor} ${textPlacement}`}>
+      <div
+        className={`flex flex-col gap-5 border-t-[6px] pt-5 ${wide ? "" : "lg:self-end"} ${ruleColor} ${textPlacement}`}
+      >
         <header className="flex flex-col gap-2">
           <h3
             id={titleId}

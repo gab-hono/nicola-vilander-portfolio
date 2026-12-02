@@ -13,6 +13,8 @@ type MediaImageProps = {
   sizes: string;
   /** Load immediately with high priority (hero / LCP image only). */
   eager?: boolean;
+  /** Keep the photo's own proportions instead of an aspect class (wide lead images). */
+  naturalRatio?: boolean;
 };
 
 export function MediaImage({
@@ -22,6 +24,7 @@ export function MediaImage({
   sizes,
   figureClassName = "",
   eager = false,
+  naturalRatio = false,
 }: MediaImageProps) {
   if (!image) {
     return (
@@ -35,7 +38,10 @@ export function MediaImage({
 
   return (
     <figure className={`flex min-w-0 flex-col gap-2 ${figureClassName}`}>
-      <div className={`relative overflow-hidden bg-surface ${className}`}>
+      <div
+        className={`relative overflow-hidden bg-surface ${className}`}
+        style={naturalRatio ? { aspectRatio: `${image.src.width} / ${image.src.height}` } : undefined}
+      >
         <Image
           src={image.src}
           alt={image.alt}
