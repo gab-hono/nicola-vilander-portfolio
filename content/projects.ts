@@ -42,9 +42,9 @@ export const projects: Project[] = [
     leadLayout: "wide",
     gallery: [],
     videos: [],
-    // No photo credit while the only image is her own handwriting.
-    credits: null,
-    // black-and-white handwritten title
+    // Stills from a rehearsal video Nícola filmed herself (confirmed 2 Dec).
+    credits: "Rehearsal stills: Nícola Vilander-Gajardo",
+    // black-and-white stills
     accent: null,
   },
   {
