@@ -2,11 +2,13 @@ import type { Project } from "./types";
 import moreThanHumanSequence from "./images/a-more-than-human-opera/sequence.jpg";
 import pedagogyArch from "./images/pedagogy-of-the-affect/pedagogy-6.jpg";
 import pedagogySculpture from "./images/pedagogy-of-the-affect/pedagogy-3.jpg";
+import pedagogyHallway from "./images/pedagogy-of-the-affect/pedagogy-hallway.jpg";
+import pedagogyColumns from "./images/pedagogy-of-the-affect/pedagogy-columns.jpg";
 import actionLead from "./images/action-is-overtaken/escena-11-a-17-14.jpg";
 import actionLake from "./images/action-is-overtaken/escena-11-a-17-9.jpg";
 import actionHouse from "./images/action-is-overtaken/escena-2-a-10-2.jpg";
-import divasFabric from "./images/divas/pict1159.jpg";
 import divasStage from "./images/divas/pict1186.jpg";
+import divasFabric from "./images/divas/pict1159.jpg";
 import elektraLead from "./images/elektra/elektra-3.jpg";
 import elektraDoorway from "./images/elektra/elektra-5.jpg";
 import elektraStage from "./images/elektra/elektra-1.jpg";
@@ -28,6 +30,7 @@ import pamBerrySphere from "./images/pam-berry/cv-pbe-041.jpg";
 // 11 Dec (Nícola's WhatsApp notes of 7 Dec): Kone Foundation grant on Listening Southward; Mister seated photo
 // replaced by her new one; Divas lead photo removed at her request (two replacements to come); red-sphere
 // photo moved from About to the Pam Berry gallery.
+// 11 Dec: two new Pedagogy photos; Divas lead = stage photo (Gabriel's choice).
 export const projects: Project[] = [
   {
     slug: "a-more-than-human-opera",
@@ -208,6 +211,15 @@ export const projects: Project[] = [
         src: pedagogySculpture,
         alt: "A young performer looks up through a bronze sculpture of standing figures, in a sunlit courtyard",
       },
+      // Two of the three photos Nícola added on 7 Dec (the third, a blurred figure by a pond, left out).
+      {
+        src: pedagogyHallway,
+        alt: "Two students in a long tiled school corridor: one crouches and looks back, the other runs away towards the light",
+      },
+      {
+        src: pedagogyColumns,
+        alt: "A student leans sideways against a white column, one arm stretched up along it, while another arm reaches round the next column",
+      },
     ],
     videos: [],
     credits: "Photos: Vicente Fernández & The Grange School",
@@ -221,17 +233,18 @@ export const projects: Project[] = [
     role: "Director, Performer, Playwright",
     description:
       "_Divas_ was a 50-minute, 360° immersive, experimental theatre work critically examining representations of women and gender within the operatic canon. Structured as a fictional television interview with three retired opera divas from the 1980s, the piece generated _Dead Divas_, a speculative “new opera” that dismantled and recomposed _La Traviata_, _Carmen_, and _Madama Butterfly_. Vocal excess, instability, repetition, and breakdown were treated as material forces rather than expressive effects.",
-    // Lead photo removed at Nícola's request (7 Dec); she will send two replacements.
-    // Until then the work shows text first, with the two remaining photos underneath.
-    leadImage: null,
+    // Former lead photo removed at Nícola's request (7 Dec); she let Gabriel pick the new lead
+    // among the two remaining photos (11 Dec): the stage photo, readable at large size.
+    leadImage: {
+      src: divasStage,
+      alt: "Black-and-white photo of performers in light clothing reaching out on a dark stage",
+      // Portrait photo in a 3:2 frame: keep the two performers at the back and the head of the one in front.
+      position: "50% 40%",
+    },
     gallery: [
       {
         src: divasFabric,
         alt: "Black-and-white photo of a figure lying on creased fabric, partly in shadow",
-      },
-      {
-        src: divasStage,
-        alt: "Black-and-white photo of performers in light clothing reaching out on a dark stage",
       },
     ],
     videos: [],
