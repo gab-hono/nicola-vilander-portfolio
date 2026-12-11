@@ -5,18 +5,18 @@ import pedagogySculpture from "./images/pedagogy-of-the-affect/pedagogy-3.jpg";
 import actionLead from "./images/action-is-overtaken/escena-11-a-17-14.jpg";
 import actionLake from "./images/action-is-overtaken/escena-11-a-17-9.jpg";
 import actionHouse from "./images/action-is-overtaken/escena-2-a-10-2.jpg";
-import divasLead from "./images/divas/pict1163.jpg";
 import divasFabric from "./images/divas/pict1159.jpg";
 import divasStage from "./images/divas/pict1186.jpg";
 import elektraLead from "./images/elektra/elektra-3.jpg";
 import elektraDoorway from "./images/elektra/elektra-5.jpg";
 import elektraStage from "./images/elektra/elektra-1.jpg";
 import misterLead from "./images/mister-the-earrings/1g4a7052.jpg";
-import misterSeated from "./images/mister-the-earrings/1g4a6984.jpg";
+import misterLipstick from "./images/mister-the-earrings/img-1268.jpg";
 import misterAudience from "./images/mister-the-earrings/1g4a7117.jpg";
 import pamBerryLead from "./images/pam-berry/pam-berry-25.jpg";
 import pamBerryDuo from "./images/pam-berry/cv-pbe-052.jpg";
 import pamBerryBall from "./images/pam-berry/cv-pbe-107.jpg";
+import pamBerrySphere from "./images/pam-berry/cv-pbe-041.jpg";
 
 // Texts validated by Nícola (7 Nov); roles and credits updated with her answers (11 Nov).
 // Images added on 13 Nov (Action is Overtaken, Pam Berry, Mister, Divas), 23 Nov (Elektra) and 30 Nov (Pedagogy of the Affect).
@@ -25,6 +25,9 @@ import pamBerryBall from "./images/pam-berry/cv-pbe-107.jpg";
 // 27 Nov: Pam Berry credits, Pedagogy years and the Action is Overtaken teaser from Nícola.
 // 2 Dec: A More-than-Human Opera lead image replaced by the sequence Nícola chose (wide layout);
 // Action is Overtaken videos moved to her Vimeo account, Prelude added. Listening Southward stays without image.
+// 11 Dec (Nícola's WhatsApp notes of 7 Dec): Kone Foundation grant on Listening Southward; Mister seated photo
+// replaced by her new one; Divas lead photo removed at her request (two replacements to come); red-sphere
+// photo moved from About to the Pam Berry gallery.
 export const projects: Project[] = [
   {
     slug: "a-more-than-human-opera",
@@ -54,6 +57,14 @@ export const projects: Project[] = [
     role: "Performer, Creative Director, Author",
     description:
       "_Listening Southward / Kaksi etelää_ opens a line of enquiry grounded in more-than-human thinking and biosociocultural justice: opera as a sensory method for listening to human–microbial relations between Patagonia and Finland. Its first paper, co-authored with Claudia Matus, was presented at the CSSM 2026 Conference (University of Helsinki).",
+    // Kone Foundation grant 2026 (one year), Nícola main applicant:
+    // https://koneensaatio.fi/en/grants-and-residencies/listening-southward-holobiont-opera-and-wounded-water-2/
+    lists: [
+      {
+        label: "Supported by",
+        items: ["Kone Foundation, Finland (2026)"],
+      },
+    ],
     leadImage: null,
     gallery: [],
     videos: [],
@@ -86,8 +97,11 @@ export const projects: Project[] = [
     },
     gallery: [
       {
-        src: misterSeated,
-        alt: "A performer in a long black dress sits beside a music stand, holding sheets of paper, in front of purple curtains",
+        // New photo from Nícola (7 Dec), replaces the seated one she asked to remove.
+        src: misterLipstick,
+        alt: "Seated on a chair, a performer in black puts on red lipstick, holding up a phone as a mirror, under a projected stage direction in Spanish",
+        // Portrait photo in a 4:3 frame: keep the face and hands.
+        position: "50% 45%",
       },
       {
         src: misterAudience,
@@ -153,6 +167,11 @@ export const projects: Project[] = [
         src: pamBerryBall,
         alt: "A performer leans against a large red ball on stage, lit in red and blue",
       },
+      {
+        // Moved here from About (Operatic & Vocal Practice) at Nícola's request (7 Dec).
+        src: pamBerrySphere,
+        alt: "A performer in a dark coat sits on a red ball, one hand raised, in front of a giant red circle on stage",
+      },
     ],
     videos: [],
     // Nícola (27 Nov): Pam Berry photographer is Cristián Villanueva. Assumed: the CV_PBe files are his
@@ -202,10 +221,9 @@ export const projects: Project[] = [
     role: "Director, Performer, Playwright",
     description:
       "_Divas_ was a 50-minute, 360° immersive, experimental theatre work critically examining representations of women and gender within the operatic canon. Structured as a fictional television interview with three retired opera divas from the 1980s, the piece generated _Dead Divas_, a speculative “new opera” that dismantled and recomposed _La Traviata_, _Carmen_, and _Madama Butterfly_. Vocal excess, instability, repetition, and breakdown were treated as material forces rather than expressive effects.",
-    leadImage: {
-      src: divasLead,
-      alt: "Black-and-white close-up of a hand and a body against creased fabric",
-    },
+    // Lead photo removed at Nícola's request (7 Dec); she will send two replacements.
+    // Until then the work shows text first, with the two remaining photos underneath.
+    leadImage: null,
     gallery: [
       {
         src: divasFabric,
