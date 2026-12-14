@@ -2,9 +2,9 @@
 
 One-page portfolio for **Nícola Vilander-Gajardo**, a Chilean transdisciplinary artist, performer and researcher working across opera, theatre and artistic research (MPhil/PhD, Guildhall School of Music and Drama, London).
 
-**Live:** [nicola-vilander-portfolio.vercel.app](https://nicola-vilander-portfolio.vercel.app)
+**Live:** [nicolavilander.com](https://www.nicolavilander.com)
 
-> **Status:** in progress. Structure, texts and navigation are in place; some photographs and all video links are still being collected, so missing images render as labelled placeholders.
+> **Status:** delivered (December 2026).
 
 ## Stack
 

@@ -6,8 +6,8 @@ import heroImage from "./images/mister-the-earrings/mister-1.jpg";
 // Hero portrait "Mister 1" chosen by Nícola (27 Nov). It comes from the Mister photos (credited to
 // Guildhall School in that project), so no separate caption in the hero.
 export const site: Site = {
-  // TODO: switch to the custom domain once it is bought and connected (2 Dec).
-  url: "https://nicola-vilander-portfolio.vercel.app",
+  // Custom domain connected on 14 Dec (DNS at GoDaddy); the apex redirects to www, so www is canonical.
+  url: "https://www.nicolavilander.com",
   name: "Nícola Vilander-Gajardo",
   fullName: "Nícola Iris Vilander-Gajardo",
   roles: [
