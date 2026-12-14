@@ -7,11 +7,18 @@ import pedagogyColumns from "./images/pedagogy-of-the-affect/pedagogy-columns.jp
 import actionLead from "./images/action-is-overtaken/escena-11-a-17-14.jpg";
 import actionLake from "./images/action-is-overtaken/escena-11-a-17-9.jpg";
 import actionHouse from "./images/action-is-overtaken/escena-2-a-10-2.jpg";
+import divasRed from "./images/divas/divas-red.jpg";
 import divasStage from "./images/divas/pict1186.jpg";
-import divasFabric from "./images/divas/pict1159.jpg";
+import divasPoster from "./images/divas/divas-poster.jpg";
+import divasProfiles from "./images/divas/divas-profiles.jpg";
 import elektraLead from "./images/elektra/elektra-3.jpg";
 import elektraDoorway from "./images/elektra/elektra-5.jpg";
 import elektraStage from "./images/elektra/elektra-1.jpg";
+import elektraAudience from "./images/elektra/elektra-audience.jpg";
+import elektraArms from "./images/elektra/elektra-arms.jpg";
+import elektraInk from "./images/elektra/elektra-ink.jpg";
+import elektraDiener from "./images/elektra/elektra-diener.jpg";
+import listeningLake from "./images/listening-southward/lago-villarrica.jpg";
 import misterLead from "./images/mister-the-earrings/1g4a7052.jpg";
 import misterLipstick from "./images/mister-the-earrings/img-1268.jpg";
 import misterAudience from "./images/mister-the-earrings/1g4a7117.jpg";
@@ -31,6 +38,8 @@ import pamBerrySphere from "./images/pam-berry/cv-pbe-041.jpg";
 // replaced by her new one; Divas lead photo removed at her request (two replacements to come); red-sphere
 // photo moved from About to the Pam Berry gallery.
 // 11 Dec: two new Pedagogy photos; Divas lead = stage photo (Gabriel's choice).
+// 14 Dec (Nícola's final round): Pedagogy text with Act of Contemplation; Divas and Elektra photos in her
+// suggested order; Listening Southward photo and Kone grant line (year and amount from the Kone Foundation page).
 export const projects: Project[] = [
   {
     slug: "a-more-than-human-opera",
@@ -59,22 +68,18 @@ export const projects: Project[] = [
     years: "2026 – ongoing",
     role: "Performer, Creative Director, Author",
     description:
-      "_Listening Southward / Kaksi etelää_ opens a line of enquiry grounded in more-than-human thinking and biosociocultural justice: opera as a sensory method for listening to human–microbial relations between Patagonia and Finland. Its first paper, co-authored with Claudia Matus, was presented at the CSSM 2026 Conference (University of Helsinki).",
-    // Kone Foundation grant 2026 (one year), Nícola main applicant:
+      "_Listening Southward / Kaksi etelää_ opens a line of enquiry grounded in more-than-human thinking and biosociocultural justice: opera as a sensory method for listening to human–microbial relations between Patagonia and Finland. Its first paper, co-authored with Claudia Matus, was presented at the CSSM 2026 Conference (University of Helsinki).\n\nThe project was awarded a €91,600 grant by the Kone Foundation (Finland) in 2026.",
+    // Kone Foundation grant: Nícola wrote "2027" and "€91.000"; the Kone page says 2026 and €91,600, used here:
     // https://koneensaatio.fi/en/grants-and-residencies/listening-southward-holobiont-opera-and-wounded-water-2/
-    lists: [
-      {
-        label: "Supported by",
-        items: ["Kone Foundation, Finland (2026)"],
-      },
-    ],
-    leadImage: null,
+    leadImage: {
+      src: listeningLake,
+      alt: "Black-and-white photo of a performer in a white dress floating on her back in a lake, arms open, with hills on the far shore",
+    },
     gallery: [],
     videos: [],
-    // Published without images (30 Nov): the photo by Adriana García Picasso never arrived.
-    // Credit to restore with it: "Photos: Adriana García Picasso".
-    credits: null,
-    // no photo yet
+    // Photo of Lake Villarrica sent by Nícola (13 Dec).
+    credits: "Photo: Adriana García Picasso",
+    // black-and-white photo
     accent: null,
   },
   {
@@ -189,7 +194,8 @@ export const projects: Project[] = [
     years: "2021 – 2025",
     role: "Theatre Education & Creativity",
     description:
-      "As Senior School Drama Teacher at The Grange School Chile (Cambridge IGCSE & A-Level Drama), Nícola led bilingual performance education grounded in embodiment and affect theory. Her _Pedagogy of the Affect_ reconsiders more-than-human encounters within the classroom: how atmosphere, emotion, and voice co-shape collective learning.",
+      // Text by Nícola (14 Dec), in her own voice (first person), replacing the earlier third-person paragraph.
+      "_Pedagogy of the Affect_ is the epistemological term under which I develop collaboration and the circulation of emotions and more-than-human agencies throughout learning-teaching contexts and day-to-day artistic practices.\n\n_Act of Contemplation_ (2024) is a site-specific physical theatre piece created for the GRAF Festival at The Grange School, Santiago, around Mario Irarrázabal’s sculpture _TIME_. I directed and performed it with four undergraduate acting students from the Pontificia Universidad Católica de Chile. The sculpture and the school’s architecture became collaborators in the composition: the process was structured through concrete variables (time, space, number of participants and actions), and the piece was built from what each performer brought, with authorship shared through the encounter between their practices.",
     lists: [
       {
         label: "Student productions directed and mentored",
@@ -233,24 +239,33 @@ export const projects: Project[] = [
     role: "Director, Performer, Playwright",
     description:
       "_Divas_ was a 50-minute, 360° immersive, experimental theatre work critically examining representations of women and gender within the operatic canon. Structured as a fictional television interview with three retired opera divas from the 1980s, the piece generated _Dead Divas_, a speculative “new opera” that dismantled and recomposed _La Traviata_, _Carmen_, and _Madama Butterfly_. Vocal excess, instability, repetition, and breakdown were treated as material forces rather than expressive effects.",
-    // Former lead photo removed at Nícola's request (7 Dec); she let Gabriel pick the new lead
-    // among the two remaining photos (11 Dec): the stage photo, readable at large size.
+    // Photos in Nícola's suggested order (13 Dec): 1 lead, then the stage photo, 3 and 4.
+    // The fabric photo (pict1159) left out: the gallery holds three, and it showed the same lying figure.
+    // Lead and "4" are 1280×720 video stills: the best files available.
     leadImage: {
-      src: divasStage,
-      alt: "Black-and-white photo of performers in light clothing reaching out on a dark stage",
-      // Portrait photo in a 3:2 frame: keep the two performers at the back and the head of the one in front.
-      position: "50% 40%",
+      src: divasRed,
+      alt: "Three performers in red velvet on a dark stage: two lean towards each other from either side, a third lies upside down below with one leg raised",
     },
     gallery: [
       {
-        src: divasFabric,
-        alt: "Black-and-white photo of a figure lying on creased fabric, partly in shadow",
+        src: divasStage,
+        alt: "Black-and-white photo of performers in light clothing reaching out on a dark stage",
+        position: "50% 40%",
+      },
+      {
+        src: divasPoster,
+        alt: "Poster for Divas: a performer with hoop earrings and a gold collar in front of the title in large red letters",
+        position: "50% 30%",
+      },
+      {
+        src: divasProfiles,
+        alt: "Two performers in period costume seen in profile against a black background",
       },
     ],
     videos: [],
     credits: "Photos: Eduardo Vial Paúl (2019)",
-    // black-and-white photos
-    accent: null,
+    // deep red of the costumes in the lead photo (#60181f)
+    accent: "#df818a",
   },
   {
     slug: "elektra",
@@ -271,6 +286,24 @@ export const projects: Project[] = [
       {
         src: elektraStage,
         alt: "Wide view of a dark stage: two metal scaffold towers frame a lit doorway where a group of performers is gathered on a staircase",
+      },
+      // Added 13 Dec in Nícola's suggested order (2, 3, 4, then the unnumbered one).
+      // "1 Opcional" (12.5 MB) is optional and over the Drive connector's limit: left out.
+      {
+        src: elektraAudience,
+        alt: "Performers crawl across the floor in warm light while others in long black dresses lean on a metal scaffold, watched by a standing audience",
+      },
+      {
+        src: elektraArms,
+        alt: "A performer stretches both arms high between two performers in black, among the audience, scaffold towers behind",
+      },
+      {
+        src: elektraInk,
+        alt: "A performer kneels on the floor, hands covered in black ink, over a sheet of paper marked with ink",
+      },
+      {
+        src: elektraDiener,
+        alt: "Three performers in black under red and blue light between scaffold towers, the word “Diener” projected above them",
       },
     ],
     videos: [],

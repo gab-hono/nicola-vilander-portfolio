@@ -85,9 +85,12 @@ export function ProjectArticle({ project, reverse = false }: ProjectArticleProps
             {role && ` · ${role}`}
           </p>
         </header>
-        <p>
-          <RichText text={description} />
-        </p>
+        {/* A blank line in the description ("\n\n") starts a new paragraph. */}
+        {description.split("\n\n").map((paragraph) => (
+          <p key={paragraph}>
+            <RichText text={paragraph} />
+          </p>
+        ))}
         <TextLists lists={lists} />
         {credits && <p className="text-[13px] text-muted">{credits}</p>}
       </div>

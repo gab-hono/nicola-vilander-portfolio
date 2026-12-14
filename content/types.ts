@@ -37,7 +37,7 @@ export type Project = {
   years: string;
   /** null until Nícola confirms it. */
   role: string | null;
-  /** Accepts _underscores_ around work titles to set them in italics. */
+  /** Accepts _underscores_ around work titles to set them in italics; "\n\n" separates paragraphs. */
   description: string;
   lists?: TextList[];
   /** null until the photo arrives; the component renders a placeholder. */
